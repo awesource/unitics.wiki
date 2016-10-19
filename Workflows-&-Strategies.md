@@ -12,9 +12,13 @@ In a Kanban system, columns are used to split projects into categories and cards
 This page is meant to serve as a guide to explain our choice of columns, their hierarchical equivalence and the rules that defines how cards should travel within the hierarchy.
 
 ###### Columns
-The columns below are listed in ascending order of hierarchy.
+The columns below are listed in ascending order of hierarchy. Column names are literal and self-explanatory.
 
 1. The Todo column
 2. The InProgress Column
 3. The InReview Column
 4. The Completed Column
+
+##### Cards
+Cards are used to represents issues and tasks that needs to be completed as parts of a milestone.
+Every card
