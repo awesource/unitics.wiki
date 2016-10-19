@@ -25,3 +25,19 @@ This page describes the software development processes that will be followed (ho
 ##practice
 
 >We have met the *Front Office* to collect information concerning inquiries and registrations.
+
+#Feasibility Study
+##theory
+
+>After requirement gathering, the team comes up with a rough plan of software process. At this step the team analyzes if a software can be made to fulfill all requirements of the user and if there is any possibility of software being no more useful. It is found out, if the project is financially, practically and technologically feasible for the organization to take up. There are many algorithms available, which help the developers to conclude the feasibility of a software project.
+
+##practice
+
+#System Analysis
+##theory
+
+>At this step the developers decide a roadmap of their plan and try to bring up the best software model suitable for the project. System analysis includes:
+* Understanding of software product limitations
+* Learning system related problems or changes to be done in existing systems beforehand
+* Identifying and addressing the impact of project on organization and personnel etc.
+The project team analyzes the scope of the project and plans the schedule and resources accordingly.
