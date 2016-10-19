@@ -6,4 +6,4 @@ Unitics aims to deliver a comprehensive and robust content management system dir
 
 For an overview of the development processed followed in this project, visit [Software Development Processes](https://github.com/awesource/unitics/wiki/Software-Development-Processes).
 
-To start working on this project visit [Target Audience & Requirements](https://github.com/awesource/unitics/wiki/Workflows-&-Strategies). This page describes what you need to know to contribute to this project.
+For an overview of how tasks are managed in visit [Workflows & Strategies](https://github.com/awesource/unitics/wiki/Workflows-&-Strategies).
