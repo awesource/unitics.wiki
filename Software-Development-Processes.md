@@ -86,3 +86,42 @@ This page describes the software development processes that will be followed (ho
 >Software may need to be integrated with the libraries, databases and other program(s). This stage of SDLC is involved in the integration of software with outer world entities.
 
 ##practice
+
+#Documentation
+##theory
+
+>An important task is documenting the internal design of software for the purpose of future maintenance and enhancement.
+
+##practice
+
+#Deployment
+##theory
+
+>This means installing the software on user machines. At times, software needs post-installation configurations at user end. Software is tested for portability and adaptability and integration related issues are solved during implementation.
+
+##practice
+
+#Training and Support
+##theory
+
+>People are occasionally resistant to change and avoid venturing into an unfamiliar area, so as a part of the deployment phase, its very important to have training classes for the most enthusiastic software users (build excitement and confidence), shifting the training towards the neutral users intermixed with the avid supporters, and finally incorporate the rest of the organization into adopting the new software. The users are trained on, or aided with the documentation on how to operate the software and how to keep the software operational.
+
+>Users will have lots of questions and software problems which leads to the next phase of software.
+
+##practice
+
+#Operations & Maintenance
+##theory
+
+>Maintaining and enhancing software to cope with newly discovered problems or new requirements can take far more time than the initial development of the software. Not only may it be necessary to add code that does not fit the original design but just determining how software works at some point after it is completed may require significant effort by a software engineer.
+
+>The software is maintained timely by updating the code according to the changes taking place in user end environment or technology. This phase may face challenges from hidden bugs and real-world unidentified problems.
+
+##practice
+
+#Deposition
+##theory
+
+>As time elapses, the software may decline on the performance front. It may go completely obsolete or may need intense upgradation. Hence a pressing need to eliminate a major portion of the system arises. This phase includes archiving data and required software components, closing down the system, planning disposition activity and terminating system at appropriate end-of-system time.
+
+##practice
