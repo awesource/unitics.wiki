@@ -52,3 +52,8 @@ The project team analyzes the scope of the project and plans the schedule and re
 >The architecture of a software system refers to an abstract representation of that system. Architecture is concerned with making sure the software system will meet the requirements of the product, as well as ensuring that future requirements can be addressed.
 
 ##practice
+
+#Coding Guidelines
+##theory
+
+##practice
