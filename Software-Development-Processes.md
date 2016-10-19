@@ -65,3 +65,24 @@ This page describes the software development processes that will be followed (ho
 >This step is also known as programming phase. The implementation of software design starts in terms of writing program code in the suitable programming language and developing error-free executable programs efficiently.
 
 ##practice
+
+#Testing
+##theory
+
+>Software testing is done while coding by the developers and thorough testing is conducted by testing experts at various levels of code such as:
+* Module testing
+* Program testing
+* Product testing
+* In-house testing
+* Testing the product at user’s end
+
+>Early discovery of errors and their remedy is the key to reliable software.
+
+##practice
+
+#Integration
+##theory
+
+>Software may need to be integrated with the libraries, databases and other program(s). This stage of SDLC is involved in the integration of software with outer world entities.
+
+##practice
