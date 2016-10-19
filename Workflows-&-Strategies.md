@@ -21,4 +21,3 @@ The columns below are listed in ascending order of hierarchy. Column names are l
 
 ##### Cards
 Cards are used to represents issues and tasks that needs to be completed as parts of a milestone.
-Every card
