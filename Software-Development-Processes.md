@@ -40,7 +40,8 @@ This page describes the software development processes that will be followed (ho
 * Understanding of software product limitations
 * Learning system related problems or changes to be done in existing systems beforehand
 * Identifying and addressing the impact of project on organization and personnel etc.
-The project team analyzes the scope of the project and plans the schedule and resources accordingly.
+
+>The project team analyzes the scope of the project and plans the schedule and resources accordingly.
 
 ##practice
 
