@@ -21,3 +21,35 @@ The columns below are listed in ascending order of hierarchy. Column names are l
 
 ##### Cards
 Cards are used to represents issues and tasks that needs to be completed as parts of a milestone.
+
+###Strategies
+===
+
+We are going to use an iterative model of development for this project. In other words, our development processes will be done in cycles.
+
+For the time being we will work with 2 cycles (at least 2 more cycles may be added later):
+* Build Cycle
+* Alpha Cycle
+
+##### Build Cycle
+
+The purpose of this cycle is to introduce a new build of the project, with a few new features.  
+This cycle is expected to last 1 business week: Monday to Friday.  
+Monday to Thursday are for Coding/Implementation.  
+Friday is for code reviews.
+
+##### Alpha Cycle
+
+The purpose of this is to introduce a new alpha version of the project which will be tested under real-world conditions, but in a very controlled environment.  
+This cycle is expected to last 1 month.
+The first 3 weeks will comprise of 3 Build Cycles (described above).  
+The 4th week (plus whatever days are left in the month after the 4th week) is for:
+* Testing
+* Integration
+* Documentation
+* Deployment
+* Training and Support
+
+Since the project is currently for in-house use only, the target audience of this cycle will be a very small subset of the in-house staff.
+
+For an explanation of the software development processes stated above, please see [Software Development Processes](https://github.com/awesource/unitics/wiki/Software-Development-Processes)
