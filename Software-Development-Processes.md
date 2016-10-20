@@ -26,22 +26,19 @@ This page describes the software development processes that will be followed (ho
 
 >We have met the *Front Office* to collect information concerning inquiries and registrations.
 
-#Feasibility Study
-##theory
-
->After requirement gathering, the team comes up with a rough plan of software process. At this step the team analyzes if a software can be made to fulfill all requirements of the user and if there is any possibility of software being no more useful. It is found out, if the project is financially, practically and technologically feasible for the organization to take up. There are many algorithms available, which help the developers to conclude the feasibility of a software project.
-
-##practice
-
 #System Analysis
 ##theory
 
->At this step the developers decide a road map of their plan and try to bring up the best software model suitable for the project. System analysis includes:
-* Understanding of software product limitations
-* Learning system related problems or changes to be done in existing systems beforehand
-* Identifying and addressing the impact of project on organization and personnel etc.
+>This is defined as the process of studying a procedure or business in order to identify its goals and purposes and create systems and procedures that will achieve them in an efficient way. Relevant steps include:
+* Scope Definition: denoting an instrument for observing, viewing, or examining
+* Problem analysis: analyzing the problem that arises
+* Requirements analysis: determining the conditions that need to be met
+* Logical design: looking at the logical relationship among the objects
+* Decision analysis: making a final decision
 
->The project team analyzes the scope of the project and plans the schedule and resources accordingly.
+>[Use cases](https://en.wikipedia.org/wiki/Use_case) are widely used systems analysis modeling tools for identifying and expressing the functional requirements of a system. Each use case is a business scenario or event for which the system must provide a defined response
+
+>For more information see [System Analysis](https://en.wikipedia.org/wiki/Systems_analysis)
 
 ##practice
 
