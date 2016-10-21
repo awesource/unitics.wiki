@@ -1,6 +1,11 @@
 
 This page describes the requirements that have to be met by the system.
 
+##Table of Content
+* [Student Registration] (#student-registration)
+	* [Inquiry] (#inquiry)
+	* [Registration] (#registration)
+
 ##Student Registration
 
 This covers the registration of current and potential students (inquiry).
@@ -53,7 +58,38 @@ Data present on the registration form are:
 	* Date of Birth
 	* Gender
 	* Passport
+* Education *(maximum of three entries allowed)*
+	* Institution
+	* Degree/Diploma
+	* Performance
+	* Subject/Area
+	* Place
+	* Year
+* Work Experience (last job only)
+	* Organisation Name
+	* From
+	* To
+	* Designation
+	* Nature of Work
+* Registration Details and Contract Terms
+	* Admission Type
+	* Program/Course
+	* City *(should probably be auto-populated, gotten from the Institute Registration database)*
+	* Center *(should probably be auto-populated, gotten from the Institute Registration database)*
+	* Fee Master Code
+	* No. of Semesters
+	* SOL
+	* *Please consult the **Application for Admission** form for **Fee Details**, **Courseware Fee** and **Student Declaration**.*
+
 * For office Use Only
+	* Student ID *(should probably be auto-generatable)*
+	* Registration Number *(should probably be auto-generatable)*
+	* Receipt Number *(should probably be auto-generatable)*
+	* Receipt Date
+	* Payment Mode
+		* Cash
+		* Cheque
+		* Credit
 
 Other specific user requests include:
 * The ability to see all previous inquiries (if any) of the student to be registered
