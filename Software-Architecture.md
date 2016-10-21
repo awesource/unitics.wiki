@@ -13,4 +13,5 @@ To cater for the distributed nature of the system, a service-oriented path would
  - The Data persistence layer
  - The Business logic layer
  - The Interface layer
- - The User layer
+ - The User Interface layer
+ - The UI Plugin layer
