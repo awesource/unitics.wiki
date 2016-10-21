@@ -10,4 +10,4 @@ For an overview of the development processed followed in this project, visit [So
 
 For an overview of how tasks are managed visit [Workflows & Strategies](https://github.com/awesource/unitics/wiki/Workflows-&-Strategies).
 
-For user requirements the project should meet, visit [User Requirements] (https://github.com/awesource/unitics/wiki/User-Requirements)
+For user requirements the project should meet, visit [User Requirements] (https://github.com/awesource/unitics/wiki/User-Requirements).
