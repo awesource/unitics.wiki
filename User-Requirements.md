@@ -42,55 +42,12 @@ Information lacking on both forms that are needed are:
 * Time out
 
 Other specific user requests include:
-* The ability to querry how many people enquired on a particular subject
+* The ability to query how many people inquired on a particular subject
 
 ###Registration
 
-Data present on the registration form are:
-* Date
-* PA Number
-* Personal Data
-	* Name
-	* Address
-	* IC No.
-	* Phone
-	* Email
-	* Date of Birth
-	* Gender
-	* Passport
-* Education *(maximum of three entries allowed)*
-	* Institution
-	* Degree/Diploma
-	* Performance
-	* Subject/Area
-	* Place
-	* Year
-* Work Experience (last job only)
-	* Organisation Name
-	* From
-	* To
-	* Designation
-	* Nature of Work
-* Registration Details and Contract Terms
-	* Admission Type
-	* Program/Course
-	* City *(should probably be auto-populated, gotten from the Institute Registration database)*
-	* Center *(should probably be auto-populated, gotten from the Institute Registration database)*
-	* Fee Master Code
-	* No. of Semesters
-	* SOL
-	* *Please consult the **Application for Admission** form for **Fee Details**, **Courseware Fee** and **Student Declaration**.*
-
-* For office Use Only
-	* Student ID *(should probably be auto-generatable)*
-	* Registration Number *(should probably be auto-generatable)*
-	* Receipt Number *(should probably be auto-generatable)*
-	* Receipt Date
-	* Payment Mode
-		* Cash
-		* Cheque
-		* Credit
+Please consult the **Application for Admission** form.
 
 Other specific user requests include:
 * The ability to see all previous inquiries (if any) of the student to be registered
-* The ability to querry how many people who enquired on a particular subject actually registered for it
+* The ability to query how many people who inquired on a particular subject actually registered for it
