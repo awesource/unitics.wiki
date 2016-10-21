@@ -8,10 +8,10 @@ This covers the registration of current and potential students (inquiry).
 ###Inquiry
 Data present on the current **Inquiry Form** are:
 * Name (collected in parts, like Surname, First Name, ...)
-* Location <small>I guess this should be Address</small>
+* Location *I guess this should be Address*
 * Phone number
 * E-mail
-* Remarks <small>whose remarks</small>
+* Remarks *whose remarks*
 
 Data present on the **Pre-Application Form** are:
 * Date of birth
