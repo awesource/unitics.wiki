@@ -1,4 +1,5 @@
 
+##Introduction
 This page describes the requirements that have to be met by the system.
 
 ##Table of Content
@@ -8,10 +9,18 @@ This page describes the requirements that have to be met by the system.
 * [Student Registration] (#student-registration)
 * [Student Timeline] (#student-timeline)
 * [Attendance System] (#attendance-system)
+* [Academic Session] (#academic-session)
 * [Batch/Class-System] (batchclass-system)
 * [Course System] (#course-system)
 * [Student Academic Records] (#student-academic-records)
 * [Financials] (#financials)
+* [Human Resource] (#human-resource)
+* [Access Control] (#access-control)
+* [Timetable] (#timetable)
+* [Announcement] (#announcement)
+* [Archive] (#archive)
+* [Repository Features] (#repository-features)
+* [Messaging] (#messaging)
 
 ##Student Registration
 
@@ -55,6 +64,12 @@ Other specific user requests include:
 
 Please consult the **Application for Admission** form.
 
+Needed pieces of information include:
+* {{Student Bio, same as those collected under [Inquiry](#inquiry)}}
+* Credentials (like Birth certificate)
+* Parent/Guardian Name
+* Parent/Guardian Number
+
 Other specific user requests include:
 * The ability to see all previous inquiries (if any) of the student to be registered
 * The ability to query how many people who inquired on a particular program actually registered for it
@@ -70,6 +85,8 @@ Specific user requests include:
 Specific user requests include:
 * The ability to know what students were present for a particular program.
 * The ability to know the percentage of time for which a student was present or absent for a particular program.
+
+##Academic Session
 
 ##Batch/Class-System
 
@@ -93,5 +110,22 @@ Specific user requests include:
 * it should be possible to view relevant info about a particular payment, like date, amount paid, payment status (like complete, pending, ...), paymenet mode (cash, cheque...), ...
 * It should be possible to generate a receipt for a payment
 * It should be possible to run basic analytics and generate graph reports for various payment info
+* The system must cater for the fact that each program has a fee attached to it, and allows for scholarships
 
-[Page Top] (#table-of-content)
+##Human Resource
+
+##Access Control
+
+##Timetable
+
+##Announcement
+
+##Archive
+
+##Repository Features
+
+Materials like handbooks can be held here.
+
+##Messaging
+
+[Page Top] (#introduction)
