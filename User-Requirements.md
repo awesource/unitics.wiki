@@ -11,6 +11,7 @@ This page describes the requirements that have to be met by the system.
 * [Batch/Class-System] (batchclass-system)
 * [Course System] (#course-system)
 * [Student Academic Records] (#student-academic-records)
+* [Financials] (#financials)
 
 ##Student Registration
 
@@ -92,3 +93,5 @@ Specific user requests include:
 * it should be possible to view relevant info about a particular payment, like date, amount paid, payment status (like complete, pending, ...), paymenet mode (cash, cheque...), ...
 * It should be possible to generate a receipt for a payment
 * It should be possible to run basic analytics and generate graph reports for various payment info
+
+[Page Top] (#table-of-content)
