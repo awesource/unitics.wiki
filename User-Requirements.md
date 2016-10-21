@@ -50,4 +50,15 @@ Please consult the **Application for Admission** form.
 
 Other specific user requests include:
 * The ability to see all previous inquiries (if any) of the student to be registered
-* The ability to query how many people who inquired on a particular subject actually registered for it
+* The ability to query how many people who inquired on a particular program actually registered for it
+
+##Student Timeline
+
+Specific user requests include:
+* The ability to view the history of a student, from inquiry to graduation.
+
+##Attendance System
+
+Specific user requests include:
+* The ability to know what students were present for a particular program.
+* The ability to know the percentage of time for which a student was present or absent for a particular program.
