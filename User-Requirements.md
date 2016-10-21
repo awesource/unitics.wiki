@@ -5,6 +5,9 @@ This page describes the requirements that have to be met by the system.
 * [Student Registration] (#student-registration)
 	* [Inquiry] (#inquiry)
 	* [Registration] (#registration)
+* [Student Registration] (#student-registration)
+* [Student Timeline] (#student-timeline)
+* [Attendance System] (#attendance-system)
 
 ##Student Registration
 
