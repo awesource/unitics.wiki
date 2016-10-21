@@ -20,7 +20,7 @@ Data present on the current **Inquiry Form** are:
 * Location *(I guess this should be Address)*
 * Phone number
 * E-mail
-* Remarks *(whose remarks?)*
+* Remarks *(this should be filled by the staff not visitor)*
 
 Data present on the **Pre-Application Form** are:
 * Date of birth
@@ -65,3 +65,10 @@ Specific user requests include:
 Specific user requests include:
 * The ability to know what students were present for a particular program.
 * The ability to know the percentage of time for which a student was present or absent for a particular program.
+
+##Batch/Class-System
+
+Specific user requests include:
+* Every student must belong to a batch
+* It should be possible to move a student from batch to batch
+* It should be possible to run a query against a batch, like find out how many students in a batch have paid their fees completely
