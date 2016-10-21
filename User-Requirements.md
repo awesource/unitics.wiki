@@ -17,14 +17,14 @@ Data present on the **Pre-Application Form** are:
 * Date of birth
 * Gender
 * What brought me to NIIT
-> * Advertisement
-	> * Newspaper
-	  * Internet
-	  * TV
-	  * Radio
-	  * Poster/Banner
-	  * Newspaper Insert
-  * NIIT Staff
-  * Others (please specify)
+	* Advertisement
+		* Newspaper
+		* Internet
+		* TV
+		* Radio
+		* Poster/Banner
+		* Newspaper Insert
+	* NIIT Staff
+	* Others (please specify)
 
 There are other pieces of information on the **Pre-Application Form** that are now *deprecated*. Such data have been ignored here.
