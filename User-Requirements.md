@@ -8,6 +8,9 @@ This page describes the requirements that have to be met by the system.
 * [Student Registration] (#student-registration)
 * [Student Timeline] (#student-timeline)
 * [Attendance System] (#attendance-system)
+* [Batch/Class-System] (batchclass-system)
+* [Course System] (#course-system)
+* [Student Academic Records] (#student-academic-records)
 
 ##Student Registration
 
@@ -59,6 +62,7 @@ Other specific user requests include:
 
 Specific user requests include:
 * The ability to view the history of a student, from inquiry to graduation.
+* With the click of a button it should be easy to generate a transcript for a student
 
 ##Attendance System
 
@@ -72,3 +76,19 @@ Specific user requests include:
 * Every student must belong to a batch
 * It should be possible to move a student from batch to batch
 * It should be possible to run a query against a batch, like find out how many students in a batch have paid their fees completely
+
+##Course System
+
+##Student Academic Records
+
+Specific user requests include:
+* It should include feedbacks/remarks from appropriate faculty members
+
+##Financials
+
+Specific user requests include:
+* It should be possible to see how much each student has paid
+* It should be possible to run queries to total amount paid in a month, amount to be paid, ...
+* it should be possible to view relevant info about a particular payment, like date, amount paid, payment status (like complete, pending, ...), paymenet mode (cash, cheque...), ...
+* It should be possible to generate a receipt for a payment
+* It should be possible to run basic analytics and generate graph reports for various payment info
