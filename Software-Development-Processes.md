@@ -24,7 +24,7 @@ This page describes the software development processes that will be followed (ho
 
 ##practice
 
->We have met the *Front Office* to collect information concerning inquiries and registrations.
+>For user requirements the project should meet, visit [User Requirements] (https://github.com/awesource/unitics/wiki/User-Requirements)
 
 #System Analysis
 ##theory
