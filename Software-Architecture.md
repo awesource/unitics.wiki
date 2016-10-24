@@ -17,7 +17,7 @@ To cater for the distributed nature of the system, a service-oriented path would
 
 A very brief description of each layer follows below.
 
-*The Data Persistence Layer*
+#### The Data Persistence Layer
 This layer provides an interface for which the storage mechanisms of individual services/components within the entire architecture can be implemented. 
 Consider an instance of two concrete components *A* and *B* with entirely different development paradigms such as choice of database and cache store or even programming language with the need to share an endpoint or a certain resource, they need to be able to expose a common interface into their individual data layers.
 The Data Persistence Layer takes care of this. It defines a set of contractual (abstracted) objects which concrete implementations of the components (most especially from their own individual data layers) can implement (and even extend).
