@@ -73,6 +73,7 @@ Needed pieces of information include:
 Other specific user requests include:
 * The ability to see all previous inquiries (if any) of the student to be registered
 * The ability to query how many people who inquired on a particular program actually registered for it
+* Students may have accounts linked to their institution, probably of the format {student-name}@{school-name}.com
 
 ##Student Timeline
 
