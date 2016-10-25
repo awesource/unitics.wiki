@@ -1,6 +1,5 @@
-## PHP Specific Coding Guideline Documentation?
 ---
 title: "Editor Settings", 
-quick link: "#"
+quick link: "#",
 reference: "site"
 ---
