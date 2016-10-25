@@ -1,4 +1,3 @@
-
 ##Introduction
 This page describes the requirements that have to be met by the system.
 
@@ -73,7 +72,7 @@ Needed pieces of information include:
 Other specific user requests include:
 * The ability to see all previous inquiries (if any) of the student to be registered
 * The ability to query how many people who inquired on a particular program actually registered for it
-* Students may have accounts linked to their institution, probably of the format {student-name}@{school-name}.com
+* Students may have accounts linked to their institutions, probably of the format {student-name}@{school-name}.com
 
 ##Student Timeline
 
@@ -84,6 +83,7 @@ Specific user requests include:
 ##Attendance System
 
 Specific user requests include:
+* The use of biometrics to mark attendance.
 * The ability to know what students were present for a particular program.
 * The ability to know the percentage of time for which a student was present or absent for a particular program.
 
@@ -108,7 +108,8 @@ Specific user requests include:
 Specific user requests include:
 * It should be possible to see how much each student has paid
 * It should be possible to run queries to total amount paid in a month, amount to be paid, ...
-* it should be possible to view relevant info about a particular payment, like date, amount paid, payment status (like complete, pending, ...), paymenet mode (cash, cheque...), ...
+* it should be possible to view relevant info about a particular payment, like date, amount paid, payment status (like complete, pending, ...), payment mode (cash, cheque...), ...
+* It should support online payment
 * It should be possible to generate a receipt for a payment
 * It should be possible to run basic analytics and generate graph reports for various payment info
 * The system must cater for the fact that each program has a fee attached to it, and allows for scholarships
@@ -121,12 +122,27 @@ Specific user requests include:
 
 ##Announcement
 
+##Forum
+
+Specific user requests include:
+* This will enable parents and teachers to communicate on relevant matters.
+* There will be a moderator who would review every post before making it public on the forum.
+
 ##Archive
+
+##Boarding School Management System
+
+This will be useful to institutions that have boarding facilities.
 
 ##Repository Features
 
 Materials like handbooks can be held here.
 
 ##Messaging
+
+##Library
+
+Specific user requests include:
+* Students should be able to borrow books. A similar system may allow them buy recommended books.
 
 [Page Top] (#introduction)
