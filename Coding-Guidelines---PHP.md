@@ -1,5 +1,5 @@
 ---
-title: "Editor Settings", 
-quick link: "#",
+title: "Editor Settings" 
+quick link: "#"
 reference: "site"
 ---
