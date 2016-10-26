@@ -54,7 +54,13 @@ This page describes the software development processes that will be followed (ho
 #Coding Guidelines
 ##theory
 
+Coding conventions are a set of guidelines for a specific programming language that recommend programming style, practices, and methods for each aspect of a program written in that language.
+
+Read more on []()
+
 ##practice
+
+Visit our [coding guidelines](https://github.com/awesource/unitics/wiki/Coding-Guidelines).
 
 #Coding/Implementation
 ##theory
