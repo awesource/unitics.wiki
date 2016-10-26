@@ -25,10 +25,10 @@ Cards are used to represents issues and tasks that needs to be completed as part
 Workflows
 ---
 
-S/N | Title
----  ---
-1 | CI/CD
---- ---
+| S/N | Title|
+|---  |:---:|
+|1 | CI/CD|
+|--- | ---|
 ###Strategies
 ===
 
