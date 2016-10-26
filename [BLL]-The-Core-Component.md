@@ -1,0 +1,6 @@
+- Routing requests to modules
+- Event Handling
+- Provides Helper Libraires
+- Module Management
+- Logging
+- Shared data store?
