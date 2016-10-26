@@ -51,6 +51,8 @@ This page describes the software development processes that will be followed (ho
 
 ##practice
 
+See our [software architecture](https://github.com/awesource/unitics/wiki/Software-Architecture).
+
 #Coding Guidelines
 ##theory
 
@@ -60,7 +62,7 @@ Read more on [wikipedia](https://en.wikipedia.org/wiki/Coding_conventions).
 
 ##practice
 
-Visit our [coding guidelines](https://github.com/awesource/unitics/wiki/Coding-Guidelines).
+See our [coding guidelines](https://github.com/awesource/unitics/wiki/Coding-Guidelines).
 
 #Coding/Implementation
 ##theory
