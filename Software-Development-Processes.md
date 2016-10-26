@@ -56,7 +56,7 @@ This page describes the software development processes that will be followed (ho
 
 Coding conventions are a set of guidelines for a specific programming language that recommend programming style, practices, and methods for each aspect of a program written in that language.
 
-Read more on []()
+Read more on [wikipedia](https://en.wikipedia.org/wiki/Coding_conventions)
 
 ##practice
 
