@@ -4,6 +4,8 @@ Coding guidelines/conventions are a set of guidelines for a specific programming
 
 You can read more [here](https://en.wikipedia.org/wiki/Coding_conventions).
 
+##General Guidelines
+
 ##Language-Specific Guidelines
 
 For JavaScript, see [Coding Guidelines JavaScript](https://github.com/awesource/unitics/wiki/Coding-Guidelines-JavaScript).
