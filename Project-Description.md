@@ -16,4 +16,4 @@ Our active "TO DO" list is on [Asana](https://app.asana.com/0/201852660656677/20
 
 #Before You Start Coding
 
-Go through our [coding guidelines](https://github.com/awesource/unitics/wiki/Coding-Guidelines)
+Go through our [coding guidelines](https://github.com/awesource/unitics/wiki/Coding-Guidelines).
