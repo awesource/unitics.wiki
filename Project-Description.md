@@ -13,3 +13,7 @@ For an overview of how tasks are managed visit [Workflows & Strategies](https://
 For user requirements the project should meet, visit [User Requirements] (https://github.com/awesource/unitics/wiki/User-Requirements).
 
 Our active "TO DO" list is on [Asana](https://app.asana.com/0/201852660656677/201852660656677).
+
+#Before You Start Coding
+
+Go through our [coding guidelines](https://github.com/awesource/unitics/wiki/Coding-Guidelines)
