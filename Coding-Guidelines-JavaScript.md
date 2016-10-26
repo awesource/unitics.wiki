@@ -1,0 +1,1 @@
+[Code Conventions for the JavaScript Programming Language](http://javascript.crockford.com/code.html)
