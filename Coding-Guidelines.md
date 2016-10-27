@@ -6,6 +6,22 @@ You can read more [here](https://en.wikipedia.org/wiki/Coding_conventions).
 
 ##General Guidelines
 
+####Files and Folders
+
+These conventions may not be applicable in languages that have strong opinions on how files and folders should be named, like Java.
+
+Use camel casing for file names, except files containing classes, in which case the files should have identical casing as the class name (usually pascal casing).
+
+Where possible, let the name of the file hint on the content of the file. For instance:
+* Files containing controllers could be named *{file-name}*.controllers.*{extension}, like *app.controllers.js*.
+Similarly, you could have *app.config.json*.
+
+Folder names should be in lowercase
+
+####Whitespace
+
+Set your editor's tab to equal four (4) spaces.
+
 ##Language-Specific Guidelines
 
 For JavaScript, see [Coding Guidelines JavaScript](https://github.com/awesource/unitics/wiki/Coding-Guidelines-JavaScript).
