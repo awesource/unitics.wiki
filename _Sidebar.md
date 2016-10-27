@@ -1,4 +1,4 @@
 ### TOC
-| Title | Link|
-|:--- | :---:|
-|Home Page | [link](#home|
+| Title |
+|:--- |
+|[Home Page](home)|
