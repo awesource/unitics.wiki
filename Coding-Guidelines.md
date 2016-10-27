@@ -13,7 +13,7 @@ These conventions may not be applicable in languages that have strong opinions o
 Use camel casing for file names, except files containing classes, in which case the files should have identical casing as the class name (usually pascal casing).
 
 Where possible, let the name of the file hint on the content of the file. For instance:
-* Files containing controllers could be named *{file-name}*.controllers.*{extension}, like *app.controllers.js*.
+* Files containing controllers could be named *{file-name}*.controllers.*{extension}*, like *app.controllers.js*.
 Similarly, you could have *app.config.json*.
 
 Folder names should be in lowercase
