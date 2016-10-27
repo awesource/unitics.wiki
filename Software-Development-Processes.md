@@ -64,6 +64,15 @@ Read more on [wikipedia](https://en.wikipedia.org/wiki/Coding_conventions).
 
 See our [coding guidelines](https://github.com/awesource/unitics/wiki/Coding-Guidelines).
 
+#Development Environments and Tools
+##theory
+
+This refers to the set of processes and programming tools used to create the program or software product.
+
+You can read more [here](http://searchsoftwarequality.techtarget.com/definition/development-environment) and [here](https://en.wikipedia.org/wiki/Deployment_environment).
+
+##practice
+
 #Coding/Implementation
 ##theory
 
