@@ -15,6 +15,7 @@
 
 ## Quality Assuarance & Code Integration
 Tools must be integratable with GitHub.
+
 | Title 			| Tool(s) 		|
 |:---   			| :---    		|
 |Code Integration	| Travis-ci		|
@@ -27,3 +28,5 @@ Tools must be integratable with GitHub.
 |Acceptance Testing			| Selenium		|
 
 ## Production
+
+
