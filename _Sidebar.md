@@ -14,5 +14,5 @@
 |[Coding Guidelines](coding-guidelines)|
 |[PHP](coding-guidelines---php)|
 |[Javascript](coding-guidelines-javascript)|
-|[Development Environment](software-development-processes#development-environments-and-tools)|
+|[Development Environment](development-environment)|
 |[Coding/Implementation](software-development-processes#codingimplementation)|
