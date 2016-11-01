@@ -1,0 +1,5 @@
+Why we choose docker as a containerization platform? *very simple*. Containers are faster to set up, less prone to provisioning errors (pre-setup images and dependency wahalas), and last but not least, web app deployment is going the way of the container.
+
+Docker allows you to package an application with all of its dependencies into a standardized unit for software development.containers wrap up a piece of software in a complete filesystem that contains everything it needs to run: code, runtime, system tools, system libraries – anything you can install on a server. This guarantees that it will always run the same, regardless of the environment it is running in. Its a goodbye-solution to those _weird, it works on my computer_ remarks!
+
+Unlike other virtualization and containerization tools like vagrant, docker allows you to run every unit of your software in isolated containers. DB? it runs it own space, Project source code execution? runs in it own container, servers? on its own. I'm sure I don't have to state the benefit of this approach.
